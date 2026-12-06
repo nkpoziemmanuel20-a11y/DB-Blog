@@ -11,6 +11,7 @@ const app = express();
 app.use(
   cors({
     origin: [
+      "https://react-blog-kpozyke.vercel.app",
       "https://react-blog-navy-ten.vercel.app",
       "http://localhost:5173",
       "http://localhost:5174",
